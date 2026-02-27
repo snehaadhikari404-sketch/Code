@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Stay | Luxury Hotel Booking</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-mountain me-2"></i>HIMALAYAN RETREAT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary-custom" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero"
+        style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1605640840605-14ac1855827b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+        <div class="container">
+            <div class="hero-content animate-fade-in-up">
+                <h1 class="display-3">Experience Nepal's Finest Hospitality.</h1>
+                <p class="lead">From the peaks of Everest to the heart of Kathmandu, discover unmatched comfort in our
+                    Himalayan resorts.</p>
+                <a href="rooms.html" class="btn btn-primary-custom btn-lg">View Nepali Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Check Availability Bar -->
+    <div class="container position-relative" style="margin-top: -50px; z-index: 10;">
+        <div class="glass-panel text-white shadow-lg p-4">
+            <form class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label">Check-In</label>
+                    <input type="date" class="form-control form-control-custom">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Check-Out</label>
+                    <input type="date" class="form-control form-control-custom">
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Guests</label>
+                    <select class="form-select form-control-custom">
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4+ Guests</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary-custom w-100">Check Availability</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Featured Rooms -->
+    <section class="py-5 mt-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Our Iconic Retreats</h2>
+                <div class="mx-auto bg-primary" style="width: 60px; height: 3px;"></div>
+                <p class="text-muted mt-3">Curated luxury experiences across Nepal's most beautiful destinations.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Room 1 -->
+                <div class="col-md-4">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQjAHA3oGv2qxMuLXrowlp1AsOWsi7FavAQ&s"
+                                class="card-img-top" alt="Kathmandu Heritage Hotel">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Kathmandu Heritage Suite</h5>
+                            <p class="text-muted"><i class="fas fa-bed me-2"></i>Royal King Bed | <i
+                                    class="fas fa-wifi ms-2 me-1"></i>Free WiFi</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 15,000/night</span>
+                                <a href="rooms.html" class="btn btn-outline-primary rounded-pill">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="col-md-4">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/523370864.jpg?k=3a73471d9e18fc0849faf1b5a3295971b585de3e38bd45317f015bc2f127ba00&o="
+                                class="card-img-top" alt="Pokhara Lakeside Resort">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Pokhara Lakeside Deluxe</h5>
+                            <p class="text-muted"><i class="fas fa-bed me-2"></i>Twin Bed | <i
+                                    class="fas fa-mountain ms-2 me-1"></i>Annapurna View</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 12,500/night</span>
+                                <a href="rooms.html" class="btn btn-outline-primary rounded-pill">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="col-md-4">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9L_OHUU3tuaxVjaegW-aRT7aELgsc71JUrA&s"
+                                class="card-img-top" alt="Himalayan Mountain Lodge">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Everest Summit View Suite</h5>
+                            <p class="text-muted"><i class="fas fa-water me-2"></i>Mountain View | <i
+                                    class="fas fa-snowflake ms-2 me-1"></i>Heated Rooms</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 25,000/night</span>
+                                <a href="rooms.html" class="btn btn-outline-primary rounded-pill">Book Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">HIMALAYAN RETREAT</h5>
+                    <p class="text-muted">Experience the pinnacle of hospitality in the land of the Himalayas. We bring
+                        you the luxury of international standards with Nepali soul.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="rooms.html" class="footer-link">Rooms</a></li>
+                        <li><a href="about.html" class="footer-link">About</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Admin</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="admin-login.html" class="footer-link">Staff Login</a></li>
+                        <li><a href="#" class="footer-link">Owner Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Contact Us</h5>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i> Durbar Marg, Kathmandu, Nepal</p>
+                    <p class="text-muted"><i class="fas fa-phone me-2"></i> +977 1-4400000</p>
+                    <p class="text-muted"><i class="fas fa-envelope me-2"></i> info@himalayanretreat.com.np</p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted">
+                <p>&copy; 2026 Himalayan Retreat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

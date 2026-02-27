@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nepali Stays | Himalayan Retreat</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-mountain me-2"></i>HIMALAYAN RETREAT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="rooms.html">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary-custom" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="py-5 bg-light" style="margin-top: 80px;">
+        <div class="container text-center">
+            <h1 class="fw-bold">Discover Your Himalayan Stay</h1>
+            <p class="text-muted">Choose from our curated collection of luxury hotels across Nepal</p>
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb justify-content-center">
+                    <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Rooms</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Room Filter & List -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Filter Buttons -->
+            <div class="row mb-5 justify-content-center">
+                <div class="col-auto">
+                    <button class="btn btn-outline-primary rounded-pill filter-btn active px-4 me-2"
+                        data-filter="all">All Regions</button>
+                    <button class="btn btn-outline-primary rounded-pill filter-btn px-4 me-2"
+                        data-filter="kathmandu">Kathmandu</button>
+                    <button class="btn btn-outline-primary rounded-pill filter-btn px-4 me-2"
+                        data-filter="pokhara">Pokhara</button>
+                    <button class="btn btn-outline-primary rounded-pill filter-btn px-4"
+                        data-filter="himalayan">Himalayan</button>
+                </div>
+            </div>
+
+            <!-- Room List -->
+            <div class="row g-4" id="room-container">
+                <!-- Room 1 - Kathmandu -->
+                <div class="col-md-4 room-item kathmandu">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzQjAHA3oGv2qxMuLXrowlp1AsOWsi7FavAQ&s"
+                                class="card-img-top" alt="Kathmandu Heritage Hotel Room">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Kathmandu Heritage Suite</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-map-marker-alt me-1"></i> Durbar Marg | <i
+                                    class="fas fa-users ms-2 me-1"></i> 2 Adults</p>
+                            <p class="card-text text-muted">Experience traditional Newari architecture with modern
+                                luxury in the heart of the capital.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 15,000/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Kathmandu Heritage Suite">Book
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 2 - Pokhara -->
+                <div class="col-md-4 room-item pokhara">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/523370864.jpg?k=3a73471d9e18fc0849faf1b5a3295971b585de3e38bd45317f015bc2f127ba00&o="
+                                class="card-img-top" alt="Pokhara Lakeside Resort Room">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Pokhara Lakeside Deluxe</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-map-marker-alt me-1"></i> Phewa Lake | <i
+                                    class="fas fa-users ms-2 me-1"></i> 2 Adults, 1 Child</p>
+                            <p class="card-text text-muted">A serene escape with breathtaking views of the Annapurna
+                                range and Phewa Lake.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 12,500/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Pokhara Lakeside Deluxe">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 3 - Himalayan -->
+                <div class="col-md-4 room-item himalayan">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9L_OHUU3tuaxVjaegW-aRT7aELgsc71JUrA&s"
+                                class="card-img-top" alt="Everest Mountain Lodge Room">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Everest Summit View Suite</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-mountain me-1"></i> Solu-Khumbu | <i
+                                    class="fas fa-users ms-2 me-1"></i> 2 Adults</p>
+                            <p class="card-text text-muted">A high-altitude luxury experience with panoramic views of
+                                Mount Everest and Lhotse.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 25,000/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Everest Summit View Suite">Book
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 4 - Kathmandu -->
+                <div class="col-md-4 room-item kathmandu">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://q-xx.bstatic.com/xdata/images/hotel/max500/724920401.jpg?k=1597521618324923f697cda78f430b183c3ecc54b0eace6e64317309783f3d75&o="
+                                class="card-img-top" alt="Boudha Kathmandu Boutique Room">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Boudha Stupa View Room</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-map-marker-alt me-1"></i> Boudha | <i
+                                    class="fas fa-users ms-2 me-1"></i> 2 Adults</p>
+                            <p class="card-text text-muted">Wake up to the spiritual sight of the Great Boudhanath Stupa
+                                from your balcony.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 9,500/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Boudha Stupa View Room">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 5 - Himalayan -->
+                <div class="col-md-4 room-item himalayan">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/71/2c/c3/hotel-annapurna.jpg?w=600&h=-1&s=1"
+                                class="card-img-top" alt="Annapurna Sanctuary Lodge Interior">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Annapurna Sanctuary Eco-Lodge</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-mountain me-1"></i> Ghandruk | <i
+                                    class="fas fa-leaf ms-2 me-1"></i> Eco-Friendly</p>
+                            <p class="card-text text-muted">Sustainable luxury in the heart of Ghandruk village with
+                                authentic Gurung hospitality.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 8,000/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Annapurna Sanctuary Eco-Lodge">Book
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Room 6 - Pokhara -->
+                <div class="col-md-4 room-item pokhara">
+                    <div class="card card-custom">
+                        <div class="card-img-top-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTkgv5UqYBtrEwMbM3G6-XFrHkPQmYNvE8tA&s"
+                                class="card-img-top" alt="Luxury Hillside Room Pokhara">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Sarangkot Hillside Villa</h5>
+                            <p class="text-muted small mb-2"><i class="fas fa-map-marker-alt me-1"></i> Sarangkot | <i
+                                    class="fas fa-users ms-2 me-1"></i> 4 Adults</p>
+                            <p class="card-text text-muted">Famous for sunrise views, this villa offers private access
+                                to the best mountain lookouts.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <span class="h5 mb-0 text-primary fw-bold">Rs. 18,000/night</span>
+                                <button class="btn btn-primary-custom" data-bs-toggle="modal"
+                                    data-bs-target="#bookingModal" data-room="Sarangkot Hillside Villa">Book
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow" style="border-radius: 20px;">
+                <div class="modal-header border-0 pb-0">
+                    <h5 class="fw-bold"><i class="fas fa-mountain me-2 text-primary"></i>Book Your Himalayan Escape</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form class="needs-validation" novalidate id="bookingForm">
+                        <div class="row g-3">
+                            <div class="col-md-12">
+                                <label class="form-label">Selected Room</label>
+                                <input type="text" class="form-control form-control-custom bg-light" id="selectedRoom"
+                                    readonly>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control form-control-custom" placeholder="Sandeep Sharma"
+                                    required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control form-control-custom" placeholder="+977-98XXXXXXXX"
+                                    required>
+                            </div>
+                            <div class="col-md-12">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control form-control-custom"
+                                    placeholder="sandeep@example.com" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Check-In</label>
+                                <input type="date" class="form-control form-control-custom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Check-Out</label>
+                                <input type="date" class="form-control form-control-custom" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Adults</label>
+                                <select class="form-select form-control-custom">
+                                    <option value="1">1 Adult</option>
+                                    <option value="2" selected>2 Adults</option>
+                                    <option value="3">3 Adults</option>
+                                    <option value="4">4 Adults</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Children</label>
+                                <select class="form-select form-control-custom">
+                                    <option value="0" selected>None</option>
+                                    <option value="1">1 Child</option>
+                                    <option value="2">2 Children</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label">Special Requests</label>
+                                <textarea class="form-control form-control-custom" rows="2"
+                                    placeholder="E.g. Airport pickup, dietary needs..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-2">Submit Booking
+                                    Request</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-5">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-4">HIMALAYAN RETREAT</h5>
+                    <p class="text-muted">Experience the pinnacle of hospitality in the land of the Himalayas. We bring
+                        you the luxury of international standards with Nepali soul.</p>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="fw-bold mb-4">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="rooms.html" class="footer-link">Rooms</a></li>
+                        <li><a href="about.html" class="footer-link">About</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Staff Only</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="admin-login.html" class="footer-link">Admin Login</a></li>
+                        <li><a href="#" class="footer-link">Partner Portal</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-4">Contact Us</h5>
+                    <p class="text-muted"><i class="fas fa-map-marker-alt me-2"></i> Durbar Marg, Kathmandu, Nepal</p>
+                    <p class="text-muted"><i class="fas fa-phone me-2"></i> +977 1-4400000</p>
+                    <p class="text-muted"><i class="fas fa-envelope me-2"></i> info@himalayanretreat.com.np</p>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center text-muted">
+                <p>&copy; 2026 Himalayan Retreat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Set room name in modal
+        $(document).ready(function () {
+            $('.btn-primary-custom[data-bs-target="#bookingModal"]').on('click', function () {
+                var roomName = $(this).data('room');
+                $('#selectedRoom').val(roomName);
+            });
+        });
+    </script>
+</body>
+
+</html>
